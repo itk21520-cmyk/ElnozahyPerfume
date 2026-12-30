@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المتجر | ElnozahyPerfumes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">ElnozahyPerfumes</div>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="products.html" class="active">المتجر والطلبات</a>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h2 class="section-title">قائمة العطور المتاحة</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="934601144_1626592212818631_7233781790443864024_n.jpg" alt="عود ملكي">
+                <h3>عود ملكي فاخر (100 مل)</h3>
+                <div class="price">450 ج.م</div>
+                <button class="btn" onclick="addToCart('عود ملكي فاخر', 450)">إضافة للسلة</button>
+            </div>
+            <div class="card">
+                <img src="932420125_1628185109326008_7037483306894140964_n.jpg" alt="إليجانس نوار">
+                <h3>إليجانس نوار (100 مل)</h3>
+                <div class="price">380 ج.م</div>
+                <button class="btn" onclick="addToCart('إليجانس نوار', 380)">إضافة للسلة</button>
+            </div>
+            <div class="card">
+                <img src="934601144_1626592212818631_7233781790443864024_n.jpg" alt="مسك النزهي">
+                <h3>مسك النزهي (50 مل)</h3>
+                <div class="price">320 ج.م</div>
+                <button class="btn" onclick="addToCart('مسك النزهي', 320)">إضافة للسلة</button>
+            </div>
+            <div class="card">
+                <img src="932420125_1628185109326008_7037483306894140964_n.jpg" alt="روز جولد">
+                <h3>روز جولد النسائي (100 مل)</h3>
+                <div class="price">400 ج.م</div>
+                <button class="btn" onclick="addToCart('روز جولد النسائي', 400)">إضافة للسلة</button>
+            </div>
+        </div>
+
+        <div class="cart-box">
+            <h3 style="color:#d4af37; margin-bottom:15px;">سلة المشتريات وإتمام الطلب</h3>
+            <div id="cart-items">السلة فارغة حالياً.</div>
+            <p style="margin-top:15px; font-weight:bold;">الإجمالي: <span id="total-price">0</span> ج.م</p>
+
+            <input type="text" id="customer-name" placeholder="الاسم بالكامل">
+            <input type="text" id="customer-address" placeholder="العنوان بالتفصيل">
+            <button class="btn" style="width:100%; margin-top:10px;" onclick="sendOrder()">إرسال الطلب عبر واتساب</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 متجر ElnozahyPerfumes</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
